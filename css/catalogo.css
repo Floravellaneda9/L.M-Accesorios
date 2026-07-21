@@ -1,0 +1,103 @@
+/* ============================================================
+   CATALOGO.CSS
+   Filtros, buscador, orden, grilla y tarjetas de producto.
+   ============================================================ */
+
+/* — Barra de herramientas: buscador + orden + filtros — */
+.catalogo-toolbar {
+  display: flex; flex-wrap: wrap; gap: 1rem;
+  align-items: center; justify-content: space-between;
+  margin-bottom: 1.6rem;
+}
+
+.buscador-wrap { position: relative; flex: 1; min-width: 220px; max-width: 340px; }
+.buscador-wrap i {
+  position: absolute; left: 0.9rem; top: 50%; transform: translateY(-50%);
+  color: var(--gris-texto); font-size: 0.8rem;
+}
+.buscador-input {
+  width: 100%; padding: 0.62rem 1rem 0.62rem 2.2rem;
+  border: var(--borde-sutil); background: white;
+  font-family: var(--fuente-texto); font-size: 0.78rem; color: var(--texto);
+  transition: border-color .2s;
+}
+.buscador-input:focus { border-color: var(--carbon); outline: none; }
+
+.orden-select {
+  padding: 0.6rem 1rem;
+  border: var(--borde-sutil); background: white;
+  font-family: var(--fuente-texto); font-size: 0.72rem;
+  letter-spacing: 0.05em; color: var(--carbon);
+  cursor: pointer;
+}
+
+.filtros { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 2.5rem; }
+
+.filtro-btn {
+  padding: 0.4rem 1rem;
+  border: var(--borde-sutil); border-radius: 2px;
+  background: transparent; color: var(--gris-texto);
+  font-family: var(--fuente-texto); font-size: 0.68rem;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  cursor: pointer; transition: all .2s;
+}
+.filtro-btn:hover, .filtro-btn.activo {
+  background: var(--carbon); color: white; border-color: var(--carbon);
+}
+
+/* — Grilla — */
+.grilla-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.2rem;
+}
+
+.card-producto {
+  position: relative;
+  background: white;
+  border: var(--borde-sutil);
+  transition: all .3s; overflow: hidden;
+}
+.card-producto:hover {
+  box-shadow: var(--sombra-hover);
+  transform: translateY(-3px);
+  border-color: var(--plata);
+}
+
+.producto-img {
+  width: 100%; aspect-ratio: 1;
+  background: var(--plata-pale);
+  display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+  cursor: pointer;
+}
+.producto-img img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform .5s ease; /* zoom sutil en hover */
+}
+.card-producto:hover .producto-img img { transform: scale(1.04); }
+.producto-emoji { font-size: 3rem; }
+
+.producto-overlay {
+  position: absolute; inset: 0;
+  background: rgba(26,26,26,0.8);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity .25s;
+}
+.card-producto:hover .producto-overlay { opacity: 1; }
+
+.btn-agregar {
+  background: white; color: var(--carbon);
+  border: none; padding: 0.72rem 1.5rem;
+  font-family: var(--fuente-texto); font-size: 0.68rem;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  cursor: pointer; transition: all .2s;
+}
+.btn-agregar:hover { background: var(--plata-light); }
+
+.producto-info   { padding: 1rem 1.2rem 1.3rem; cursor: pointer; }
+.producto-codigo { font-size: 0.55rem; letter-spacing: 0.24em; color: var(--plata); text-transform: uppercase; margin-bottom: 0.3rem; }
+.producto-nombre { font-family: var(--fuente-titulos); font-size: 1.05rem; font-weight: 400; color: var(--texto); margin-bottom: 0.3rem; line-height: 1.3; }
+.producto-desc   { font-size: 0.72rem; color: var(--gris-texto); line-height: 1.5; margin-bottom: 0.5rem; }
+.producto-precio { font-size: 0.95rem; font-weight: 500; color: var(--carbon); display: inline-block; margin-right: 0.5rem; }
+.producto-material { font-size: 0.62rem; color: var(--plata); text-transform: uppercase; letter-spacing: 0.06em; }

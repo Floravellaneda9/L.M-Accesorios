@@ -1,0 +1,93 @@
+/* ============================================================
+   SECCIONES.CSS
+   Nuevos ingresos, más vendidos, métodos de pago, FAQ,
+   testimonios y contacto. Todas reutilizan las variables y
+   la clase .card-producto ya definidas.
+   ============================================================ */
+
+.seccion-alt { background: var(--plata-pale); }
+
+/* — Métodos de pago — */
+.metodos-pago {
+  display: flex; gap: 1.2rem; flex-wrap: wrap;
+}
+.metodo-pago {
+  flex: 1; min-width: 180px;
+  display: flex; flex-direction: column; align-items: center; gap: 0.8rem;
+  padding: 2rem 1.2rem;
+  background: white; border: var(--borde-sutil);
+  transition: all .25s;
+}
+.metodo-pago:hover { border-color: var(--plata); box-shadow: var(--sombra-hover); }
+.metodo-pago i { font-size: 1.8rem; color: var(--carbon); }
+.metodo-pago span {
+  font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--gris-texto); text-align: center;
+}
+
+/* — FAQ (acordeón) — */
+.faq-lista { max-width: 720px; }
+.faq-item {
+  border-bottom: var(--borde-sutil);
+}
+.faq-pregunta {
+  width: 100%; text-align: left;
+  background: none; border: none; cursor: pointer;
+  padding: 1.2rem 0;
+  display: flex; align-items: center; justify-content: space-between;
+  font-family: var(--fuente-titulos); font-size: 1.05rem;
+  color: var(--carbon);
+}
+.faq-icono { transition: transform .25s; color: var(--plata); font-size: 1.1rem; }
+.faq-item.abierto .faq-icono { transform: rotate(45deg); }
+
+.faq-respuesta {
+  max-height: 0; overflow: hidden;
+  transition: max-height .3s ease, padding .3s ease;
+  font-size: 0.82rem; color: var(--gris-texto); line-height: 1.8;
+}
+.faq-item.abierto .faq-respuesta {
+  max-height: 220px;
+  padding-bottom: 1.3rem;
+}
+
+/* — Testimonios — */
+.testimonios-grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+.testimonio-card {
+  background: white; border: var(--borde-sutil);
+  padding: 1.8rem; display: flex; flex-direction: column; gap: 0.9rem;
+}
+.testimonio-estrellas { color: var(--carbon); font-size: 0.8rem; letter-spacing: 0.2em; }
+.testimonio-texto {
+  font-family: var(--fuente-titulos); font-style: italic;
+  font-size: 0.98rem; color: var(--texto); line-height: 1.7;
+}
+.testimonio-autor {
+  font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--gris-texto);
+}
+
+/* — Contacto (idéntico al original) — */
+.seccion-contacto {
+  background: var(--plata-pale);
+  display: grid; grid-template-columns: 1fr 1fr; gap: 4rem;
+  border-top: var(--borde-sutil);
+}
+.seccion-contacto .texto-intro {
+  font-size: .9rem; color: var(--gris-texto); line-height: 1.9; max-width: 360px;
+}
+.links-contacto { display: flex; flex-direction: column; gap: 0.8rem; margin-top: 2rem; }
+.link-contacto {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 0.9rem 1.2rem; background: white;
+  border: var(--borde-sutil);
+  text-decoration: none; color: var(--texto); transition: all .2s;
+}
+.link-contacto:hover { border-color: var(--plata); box-shadow: 0 4px 16px rgba(0,0,0,0.05); }
+.link-icono  { font-size: 1.2rem; opacity: 0.7; }
+.link-label  { font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gris-texto); margin-bottom: 0.2rem; }
+.link-valor  { font-size: 0.86rem; color: var(--texto); }

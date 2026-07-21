@@ -1,0 +1,37 @@
+/* ============================================================
+   VARIABLES.CSS
+   Toda la identidad visual del sitio vive acá.
+   Para reutilizar este proyecto en otro emprendimiento:
+   cambiá estos valores y el resto del sitio se actualiza solo.
+   ============================================================ */
+
+:root {
+  /* — Colores — */
+  --carbon:        #2e2e2e;
+  --carbon-dark:   #1a1a1a;
+  --carbon-medium: #3d3d3d;
+  --plata:         #b0b0b0;
+  --plata-light:   #e2e2e2;
+  --plata-pale:    #f6f6f6;
+  --blanco:        #ffffff;
+  --gris-texto:    #6a6a6a;
+  --texto:         #1a1a1a;
+
+  /* — Estados de stock — */
+  --stock-disponible: #4a7c59;
+  --stock-ultimas:    #b8860b;
+  --stock-agotado:    #a33d3d;
+
+  /* — Tipografía — */
+  --fuente-titulos: 'Cormorant Garamond', serif;
+  --fuente-texto:   'Jost', sans-serif;
+
+  /* — Espaciados (usados en secciones) — */
+  --espacio-seccion-desktop: 5rem;
+  --espacio-seccion-tablet:  3rem;
+  --espacio-seccion-mobile:  1.5rem;
+
+  /* — Bordes / sombras reutilizables — */
+  --borde-sutil: 1px solid var(--plata-light);
+  --sombra-hover: 0 12px 40px rgba(0,0,0,0.08);
+}

@@ -1,0 +1,57 @@
+/* ============================================================
+   RESPONSIVE.CSS
+   Se cargan al final para poder sobreescribir con prioridad
+   natural de cascada (mismo criterio que el archivo original,
+   ampliado con más puntos de quiebre para celulares, que es
+   el tráfico principal del sitio).
+   ============================================================ */
+
+/* — Tablet — */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    min-height: auto; padding: 3rem 2rem; gap: 2.5rem;
+  }
+  .hero-separador  { display: none; }
+  .hero-logo-col   { padding-right: 0; }
+  .hero-texto-col  { padding-left: 0; }
+  .hero-logo       { width: 220px; height: 220px; }
+  section          { padding: var(--espacio-seccion-tablet) 1.5rem; }
+  .seccion-contacto { grid-template-columns: 1fr; gap: 2rem; }
+  .divisor         { padding: 1rem 2rem; }
+  nav              { display: none; }
+  .carrito-drawer  { width: 100%; max-width: 380px; }
+  .footer-grid     { grid-template-columns: 1fr 1fr; }
+  footer           { padding: 2.5rem 2rem 1.2rem; }
+}
+
+/* — Celular — */
+@media (max-width: 600px) {
+  header { padding: 0 1.2rem; }
+  .logo-texto { font-size: 0.95rem; letter-spacing: 0.12em; }
+
+  .hero-logo { width: 170px; height: 170px; }
+  .hero-titulo { font-size: clamp(2.6rem, 11vw, 3.4rem); }
+  .hero-sub { max-width: 100%; }
+  .hero-stats { flex-wrap: wrap; gap: 1rem; }
+
+  section { padding: var(--espacio-seccion-mobile) 1.1rem; }
+  .titulo-seccion { font-size: 1.7rem; }
+
+  .catalogo-toolbar { flex-direction: column; align-items: stretch; }
+  .buscador-wrap { max-width: 100%; }
+
+  .grilla-productos { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.8rem; }
+  .producto-nombre { font-size: 0.92rem; }
+  .producto-desc { display: none; } /* prioriza info clave en pantallas chicas */
+
+  .modal-producto { width: 94vw; }
+  .modal-info { padding: 1.5rem 1.3rem; }
+
+  .footer-grid { grid-template-columns: 1fr; gap: 1.8rem; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+
+  .metodos-pago { flex-direction: column; }
+  .testimonios-grilla { grid-template-columns: 1fr; }
+}

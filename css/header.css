@@ -1,0 +1,101 @@
+/* ============================================================
+   HEADER.CSS
+   ============================================================ */
+
+.banner-top {
+  background: var(--carbon);
+  color: rgba(255,255,255,0.6);
+  text-align: center;
+  padding: 0.5rem;
+  font-size: 0.62rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+header {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(16px);
+  border-bottom: var(--borde-sutil);
+  padding: 0 3rem;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 70px;
+}
+
+.logo-img {
+  height: 42px; width: 42px;
+  border-radius: 50%; object-fit: cover;
+  border: var(--borde-sutil);
+}
+
+.logo-texto {
+  font-family: var(--fuente-titulos);
+  font-size: 1.15rem; font-weight: 500; letter-spacing: 0.2em;
+  color: var(--carbon); text-decoration: none;
+  display: flex; align-items: center; gap: 0.7rem;
+  text-transform: uppercase;
+}
+.logo-texto span { color: var(--plata); }
+
+nav { display: flex; gap: 2.2rem; }
+nav a {
+  font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gris-texto); text-decoration: none;
+  transition: color .2s;
+}
+nav a:hover { color: var(--carbon); }
+
+.cart-btn {
+  display: flex; align-items: center; gap: 0.5rem;
+  padding: 0.42rem 1rem;
+  background: none; border: var(--borde-sutil);
+  border-radius: 2px; cursor: pointer;
+  font-family: var(--fuente-texto);
+  font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--carbon); transition: all .2s;
+}
+.cart-btn:hover { background: var(--carbon); color: white; border-color: var(--carbon); }
+
+.cart-count {
+  background: var(--carbon); color: white;
+  font-size: 0.6rem; font-weight: 600;
+  border-radius: 50%; width: 19px; height: 19px;
+  display: flex; align-items: center; justify-content: center;
+}
+.cart-btn:hover .cart-count { background: var(--plata); color: var(--carbon); }
+
+/* — WhatsApp flotante y links de header — */
+.wa-container { position: fixed; z-index: 150; }
+
+.wa-flotante {
+  width: 60px; height: 60px;
+  background: var(--carbon-dark); color: white;
+  border: 1px solid var(--blanco); border-radius: 50%;
+  display: flex; justify-content: center; align-items: center;
+  font-size: 30px; text-decoration: none;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.35);
+  transition: .3s;
+  position: fixed; bottom: 20px; right: 20px;
+}
+.wa-flotante:hover { background: white; color: var(--carbon-dark); transform: scale(1.08); }
+
+/* Links secundarios de WhatsApp (consultas / ventas): antes existían en el
+   HTML sin ningún estilo. Se muestran como pestañas discretas junto al
+   botón flotante, ocultas en mobile para no saturar la pantalla. */
+.wa-numero {
+  display: block;
+  position: fixed; right: 20px; z-index: 149;
+  background: var(--carbon); color: white;
+  font-size: 0.62rem; letter-spacing: 0.08em;
+  padding: 0.4rem 0.9rem; border-radius: 20px;
+  text-decoration: none; opacity: 0.9;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: opacity .2s;
+}
+.wa-numero:hover { opacity: 1; }
+.wa-numero:nth-of-type(1) { bottom: 90px; }
+.wa-numero:nth-of-type(2) { bottom: 130px; }
+
+@media (max-width: 768px) {
+  .wa-numero { display: none; }
+}

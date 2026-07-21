@@ -1,0 +1,54 @@
+/* ============================================================
+   FOOTER.CSS
+   ============================================================ */
+
+footer {
+  background: var(--carbon); color: rgba(255,255,255,0.7);
+  padding: 3.5rem 5rem 1.5rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1fr;
+  gap: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.footer-logo {
+  font-family: var(--fuente-titulos);
+  font-size: 1.1rem; color: rgba(255,255,255,0.9);
+  letter-spacing: 0.2em; text-transform: uppercase;
+  margin-bottom: 0.8rem;
+}
+.footer-logo span { color: var(--plata); }
+
+.footer-col p, .footer-col a {
+  display: block;
+  font-size: 0.78rem; color: rgba(255,255,255,0.55);
+  line-height: 2;
+  text-decoration: none;
+  transition: color .2s;
+}
+.footer-col a:hover { color: white; }
+
+.footer-col h4 {
+  font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase;
+  color: rgba(255,255,255,0.9); margin-bottom: 1rem; font-weight: 400;
+}
+
+.footer-social { display: flex; gap: 1rem; margin-top: 0.5rem; }
+.footer-social a {
+  width: 34px; height: 34px;
+  border: 1px solid rgba(255,255,255,0.2); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  transition: all .2s;
+}
+.footer-social a:hover { background: white; color: var(--carbon); border-color: white; }
+
+.footer-bottom {
+  padding-top: 1.5rem;
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 0.65rem; letter-spacing: 0.1em; color: rgba(255,255,255,0.4);
+  flex-wrap: wrap; gap: 0.5rem;
+}

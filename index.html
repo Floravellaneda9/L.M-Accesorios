@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>L.M. Accesorios — Aros, pulseras y cadenas | Tucumán, Argentina</title>
+  <meta name="description" content="Bijouterie y accesorios femeninos: aros, pulseras, cadenas y gargantillas. Elegí tus piezas y pedí por WhatsApp con envíos a todo el país." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="L.M. Accesorios — Piezas únicas para vos" />
+  <meta property="og:description" content="Aros, pulseras, cadenas y gargantillas seleccionadas con amor. Catálogo online con pedidos por WhatsApp." />
+  <meta property="og:image" content="./imagen/logo.png" />
+  <meta property="og:locale" content="es_AR" />
+
+  <link rel="icon" type="image/png" href="./imagen/logo.png" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- CSS organizado por componente. El orden importa: variables y base primero,
+       responsive.css al final para que sus reglas tengan prioridad en pantallas chicas. -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/header.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/catalogo.css" />
+  <link rel="stylesheet" href="css/modal.css" />
+  <link rel="stylesheet" href="css/carrito.css" />
+  <link rel="stylesheet" href="css/secciones.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+<div class="banner-top">
+  ✦ &nbsp; Pagos seguros por WhatsApp &nbsp; ✦
+</div>
+
+<div class="wa-container">
+  <a class="wa-numero" href="https://wa.me/5493815406107?text=Hola%20quiero%20hacer%20una%20consulta%20sobre%20un%20producto" target="_blank" rel="noopener">Consultas</a>
+  <a class="wa-numero" href="https://wa.me/5493816553102?text=Hola%20quiero%20hacer%20una%20consulta%20sobre%20un%20pedido" target="_blank" rel="noopener">Ventas</a>
+  <a class="wa-flotante" href="https://wa.me/5493816553102?text=Hola%20quiero%20hacer%20una%20consulta%20sobre%20un%20producto" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     HEADER
+══════════════════════════════════════════════ -->
+<header>
+  <a class="logo-texto" href="#inicio">
+    <img class="logo-img" src="./imagen/logo negro.png" alt="Logo L.M. Accesorios" />
+    L<span>.</span>M<span>.</span> Accesorios
+  </a>
+  <nav aria-label="Navegación principal">
+    <a href="#catalogo">Catálogo</a>
+    <a href="#nuevos">Nuevos ingresos</a>
+    <a href="#faq">Preguntas frecuentes</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <button class="cart-btn" onclick="abrirCerrarCarrito()" aria-label="Abrir carrito de compras">
+    🛍 Carrito
+    <span class="cart-count" id="cartCount">0</span>
+  </button>
+</header>
+
+<main>
+
+<!-- ══════════════════════════════════════════════
+     HERO
+══════════════════════════════════════════════ -->
+<section class="hero" id="inicio">
+  <div class="hero-logo-col">
+    <img class="hero-logo" src="./imagen/logo negro.png" alt="L.M. Accesorios" />
+    <div class="hero-linea-deco"></div>
+    <p class="hero-slogan">ACCESORIOS QUE REALZAN TU ESTILO</p>
+  </div>
+
+  <div class="hero-separador"></div>
+
+  <div class="hero-texto-col">
+    <p class="hero-eyebrow">✦ &nbsp; Bijouterie &nbsp; ✦ &nbsp; Accesorios</p>
+    <h1 class="hero-titulo">
+      Piezas<br>
+      <em>únicas</em><br>
+      para vos
+    </h1>
+    <p class="hero-sub">
+      Aros, pulseras, cadenas y gargantillas seleccionadas con amor.
+      Cada pieza cuenta una historia.
+    </p>
+    <div class="botones">
+      <a href="#catalogo" class="btn-primario">Ver colección</a>
+      <a href="https://wa.me/5493815406107?text=Hola%20quiero%20hacer%20una%20consulta%20sobre%20un%20producto" target="_blank" rel="noopener" class="btn-contorno">Escribinos</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">+30</span>
+        <span class="stat-label">Productos</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">Calidad</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num">✦</span>
+        <span class="stat-label">Envíos gratis a partir de $20.000</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divisor">
+  <span>Aros</span><div class="divisor-linea"></div>
+  <span>Pulseras</span><div class="divisor-linea"></div>
+  <span>Cadenas</span><div class="divisor-linea"></div>
+  <span>Gargantillas</span><div class="divisor-linea"></div>
+  <span>Combos</span>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     NUEVOS INGRESOS
+══════════════════════════════════════════════ -->
+<section id="nuevos" aria-label="Nuevos ingresos">
+  <p class="etiqueta-seccion">✦ Recién llegados</p>
+  <h2 class="titulo-seccion">Nuevos ingresos</h2>
+  <div class="grilla-productos" id="grillaNuevos"></div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     MÁS VENDIDOS
+══════════════════════════════════════════════ -->
+<section class="seccion-alt" aria-label="Más vendidos">
+  <p class="etiqueta-seccion">✦ Favoritos de siempre</p>
+  <h2 class="titulo-seccion">Más vendidos</h2>
+  <div class="grilla-productos" id="grillaMasVendidos"></div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     CATÁLOGO
+══════════════════════════════════════════════ -->
+<section id="catalogo" aria-label="Catálogo completo">
+  <p class="etiqueta-seccion">✦ Nuestra colección</p>
+  <h2 class="titulo-seccion">Catálogo</h2>
+
+  <div class="catalogo-toolbar">
+    <div class="buscador-wrap">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="buscadorInput" class="buscador-input" placeholder="Buscar producto..." aria-label="Buscar producto" />
+    </div>
+    <select id="ordenSelect" class="orden-select" aria-label="Ordenar productos">
+      <option value="">Ordenar por</option>
+      <option value="precio-asc">Precio: menor a mayor</option>
+      <option value="precio-desc">Precio: mayor a menor</option>
+      <option value="nombre-asc">Nombre: A-Z</option>
+      <option value="nombre-desc">Nombre: Z-A</option>
+      <option value="novedades">Novedades</option>
+    </select>
+  </div>
+
+  <div class="filtros">
+    <button class="filtro-btn activo"     onclick="filtrarProductos('all',        this)">Todos</button>
+    <button class="filtro-btn"            onclick="filtrarProductos('aros',       this)">Aros</button>
+    <button class="filtro-btn"            onclick="filtrarProductos('pulseras',   this)">Pulseras</button>
+    <button class="filtro-btn"            onclick="filtrarProductos('cadenas',    this)">Cadenas</button>
+    <button class="filtro-btn"            onclick="filtrarProductos('accesorios', this)">Accesorios</button>
+  </div>
+
+  <div class="grilla-productos" id="grillaProductos"></div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     MÉTODOS DE PAGO
+══════════════════════════════════════════════ -->
+<section class="seccion-alt" aria-label="Métodos de pago">
+  <p class="etiqueta-seccion">✦ Formas de pago</p>
+  <h2 class="titulo-seccion">Métodos de pago</h2>
+  <div class="metodos-pago">
+    <div class="metodo-pago"><i class="fa-solid fa-mobile-screen"></i><span>Mercado Pago</span></div>
+    <div class="metodo-pago"><i class="fa-solid fa-building-columns"></i><span>Transferencia bancaria</span></div>
+    <div class="metodo-pago"><i class="fa-solid fa-money-bill-wave"></i><span>Efectivo</span></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     PREGUNTAS FRECUENTES
+══════════════════════════════════════════════ -->
+<section id="faq" aria-label="Preguntas frecuentes">
+  <p class="etiqueta-seccion">✦ Dudas comunes</p>
+  <h2 class="titulo-seccion">Preguntas frecuentes</h2>
+  <div class="faq-lista">
+    <div class="faq-item">
+      <button class="faq-pregunta" onclick="toggleFaq(this)" aria-expanded="false">
+        ¿Cómo hago un pedido? <span class="faq-icono">+</span>
+      </button>
+      <div class="faq-respuesta">Agregá los productos que quieras al carrito y tocá "Pedir por WhatsApp". Ahí coordinamos el pago, el envío y el stock disponible.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-pregunta" onclick="toggleFaq(this)" aria-expanded="false">
+        ¿Hacen envíos a domicilio? <span class="faq-icono">+</span>
+      </button>
+      <div class="faq-respuesta">Sí, enviamos a domicilio a cargo del comprador. Envíos gratis desde $20.000.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-pregunta" onclick="toggleFaq(this)" aria-expanded="false">
+        ¿Qué métodos de pago aceptan? <span class="faq-icono">+</span>
+      </button>
+      <div class="faq-respuesta">Mercado Pago, transferencia bancaria y efectivo (para retiro en persona).</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-pregunta" onclick="toggleFaq(this)" aria-expanded="false">
+        ¿Los productos tienen garantía? <span class="faq-icono">+</span>
+      </button>
+      <div class="faq-respuesta">Sí, si el producto llega con algún defecto de fábrica lo cambiamos sin costo.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     TESTIMONIOS
+══════════════════════════════════════════════ -->
+<section class="seccion-alt" aria-label="Opiniones de clientas">
+  <p class="etiqueta-seccion">✦ Nos eligen</p>
+  <h2 class="titulo-seccion">Opiniones</h2>
+  <div class="testimonios-grilla">
+    <div class="testimonio-card">
+      <div class="testimonio-estrellas">★★★★★</div>
+      <p class="testimonio-texto">"Espacio preparado para sumar reseñas reales de clientas próximamente."</p>
+      <div class="testimonio-autor">— Próximamente</div>
+    </div>
+    <div class="testimonio-card">
+      <div class="testimonio-estrellas">★★★★★</div>
+      <p class="testimonio-texto">"Espacio preparado para sumar reseñas reales de clientas próximamente."</p>
+      <div class="testimonio-autor">— Próximamente</div>
+    </div>
+    <div class="testimonio-card">
+      <div class="testimonio-estrellas">★★★★★</div>
+      <p class="testimonio-texto">"Espacio preparado para sumar reseñas reales de clientas próximamente."</p>
+      <div class="testimonio-autor">— Próximamente</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     CONTACTO
+══════════════════════════════════════════════ -->
+<section class="seccion-contacto" id="contacto" aria-label="Contacto y pedidos">
+  <div>
+    <p class="etiqueta-seccion">✦ Hablemos</p>
+    <h2 class="titulo-seccion">Contacto &amp;<br>Pedidos</h2>
+    <p class="texto-intro">
+      ¿Tenés dudas sobre un producto? ¿Querés hacer un pedido personalizado?
+      Escribinos y te respondemos rápido.
+    </p>
+  </div>
+  <div class="links-contacto">
+    <a class="link-contacto" href="https://wa.me/5493815406107?text=Hola%20quiero%20hacer%20una%20consulta%20sobre%20un%20producto" target="_blank" rel="noopener">
+      <span class="link-icono"><i class="fa-brands fa-whatsapp"></i></span>
+      <div>
+        <div class="link-label">WhatsApp</div>
+        <div class="link-valor">+54 9 3815 406107</div>
+      </div>
+    </a>
+    <a class="link-contacto" href="https://instagram.com/lm.accesorios" target="_blank" rel="noopener">
+      <span class="link-icono"><i class="fa-brands fa-instagram"></i></span>
+      <div>
+        <div class="link-label">Instagram</div>
+        <div class="link-valor">@lm.accesorios</div>
+      </div>
+    </a>
+    <div class="link-contacto" style="cursor:default">
+      <span class="link-icono">📍</span>
+      <div>
+        <div class="link-label">Ubicación</div>
+        <div class="link-valor">Tucumán, Argentina</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <div class="footer-logo">L<span>.</span>M<span>.</span> Accesorios</div>
+      <p>Accesorios que realzan tu estilo.</p>
+      <div class="footer-social">
+        <a href="https://instagram.com/lm.accesorios" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/5493815406107" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <a href="https://wa.me/5493815406107" target="_blank" rel="noopener">+54 9 3815 406107</a>
+      <a href="https://instagram.com/lm.accesorios" target="_blank" rel="noopener">@lm.accesorios</a>
+      <p>Tucumán, Argentina</p>
+    </div>
+    <div class="footer-col">
+      <h4>Horarios</h4>
+      <p>Lunes a viernes: 9 a 19hs</p>
+      <p>Sábados: 9 a 13hs</p>
+    </div>
+    <div class="footer-col">
+      <h4>Envíos</h4>
+      <p>A domicilio a cargo del comprador</p>
+      <p>Envíos gratis desde $20.000</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 L.M. Accesorios · Todos los derechos reservados</span>
+    <span>Hecho con ♡ en Tucumán</span>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════════════
+     CARRITO
+══════════════════════════════════════════════ -->
+<div class="carrito-overlay" id="carritoOverlay" onclick="abrirCerrarCarrito()"></div>
+<div class="carrito-drawer" id="carritoDrawer" role="dialog" aria-label="Carrito de compras">
+  <div class="carrito-header">
+    <h2>Tu carrito</h2>
+    <button class="btn-cerrar" onclick="abrirCerrarCarrito()" aria-label="Cerrar carrito">✕</button>
+  </div>
+  <div class="carrito-items" id="carritoItems"></div>
+  <div class="carrito-footer" id="carritoFooter" style="display:none">
+    <div class="carrito-total">
+      <span>Total</span>
+      <strong id="carritoTotal">$0</strong>
+    </div>
+    <a id="waLink" class="btn-whatsapp" href="#" target="_blank" rel="noopener">
+      💬 &nbsp; Pedir por WhatsApp
+    </a>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     MODAL DE PRODUCTO
+══════════════════════════════════════════════ -->
+<div class="modal-overlay" id="modalOverlay" onclick="cerrarModalProducto()"></div>
+<div class="modal-producto" id="modalProducto" role="dialog" aria-label="Detalle de producto">
+  <div class="modal-visual-wrap" id="modalImg"></div>
+  <div class="modal-info">
+    <button class="btn-cerrar-modal" onclick="cerrarModalProducto()" aria-label="Cerrar">✕</button>
+    <h3 id="modalNombre"></h3>
+    <p id="modalDescripcion"></p>
+    <div class="modal-detalle">Material</div>
+    <div id="modalMaterial"></div>
+    <div id="modalPrecio"></div>
+    <div id="modalStock" class="producto-stock"></div>
+    <div class="modal-selector-cantidad">
+      <button class="qty-btn" onclick="cambiarCantidadModal(-1)">−</button>
+      <span id="modalCantidad">1</span>
+      <button class="qty-btn" onclick="cambiarCantidadModal(1)">+</button>
+    </div>
+    <button class="btn-agregar-modal" onclick="agregarDesdeModal()">Agregar al carrito</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
