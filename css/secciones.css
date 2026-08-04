@@ -51,26 +51,6 @@
   padding-bottom: 1.3rem;
 }
 
-/* — Testimonios — */
-.testimonios-grilla {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1.5rem;
-}
-.testimonio-card {
-  background: white; border: var(--borde-sutil);
-  padding: 1.8rem; display: flex; flex-direction: column; gap: 0.9rem;
-}
-.testimonio-estrellas { color: var(--carbon); font-size: 0.8rem; letter-spacing: 0.2em; }
-.testimonio-texto {
-  font-family: var(--fuente-titulos); font-style: italic;
-  font-size: 0.98rem; color: var(--texto); line-height: 1.7;
-}
-.testimonio-autor {
-  font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--gris-texto);
-}
-
 /* — Contacto (idéntico al original) — */
 .seccion-contacto {
   background: var(--plata-pale);

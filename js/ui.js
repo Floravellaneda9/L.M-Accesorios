@@ -52,7 +52,6 @@ function tarjetaProducto(p) {
         <div class="producto-nombre">${p.nombre}</div>
         <p class="producto-desc">${p.descripcion}</p>
         <div class="producto-precio">${formatearPrecio(p.precio)}</div>
-        <div class="producto-material">${p.material}</div>
         <div class="producto-stock ${estado.clase}">● ${estado.texto}</div>
       </div>
     </div>
@@ -194,7 +193,6 @@ export function abrirModalProducto(id) {
   renderizarGaleria();
   document.getElementById('modalNombre').textContent = p.nombre;
   document.getElementById('modalDescripcion').textContent = p.descripcion;
-  document.getElementById('modalMaterial').textContent = p.material;
   document.getElementById('modalPrecio').textContent = formatearPrecio(p.precio);
   document.getElementById('modalStock').textContent = estado.texto;
   document.getElementById('modalStock').className = `producto-stock ${estado.clase}`;

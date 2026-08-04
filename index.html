@@ -6,20 +6,22 @@
 
   <title>L.M. Accesorios — Aros, pulseras y cadenas | Tucumán, Argentina</title>
   <meta name="description" content="Bijouterie y accesorios femeninos: aros, pulseras, cadenas y gargantillas. Elegí tus piezas y pedí por WhatsApp con envíos a todo el país." />
-
+  
+  <meta name="author" content="L.M. Accesorios" />
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="L.M. Accesorios — Piezas únicas para vos" />
   <meta property="og:description" content="Aros, pulseras, cadenas y gargantillas seleccionadas con amor. Catálogo online con pedidos por WhatsApp." />
   <meta property="og:image" content="./imagen/logo.png" />
   <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="L.M. Accesorios" />
 
-  <link rel="icon" type="image/png" href="./imagen/logo.png" />
+  <link rel="icon" type="image/png" href="./imagen/favicon.png" />
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
 
-  <!-- CSS organizado por componente. El orden importa: variables y base primero,
+  <!-- CSS organizado por componente.variables y base primero,
        responsive.css al final para que sus reglas tengan prioridad en pantallas chicas. -->
   <link rel="stylesheet" href="css/variables.css" />
   <link rel="stylesheet" href="css/base.css" />
@@ -119,7 +121,6 @@
   <span>Pulseras</span><div class="divisor-linea"></div>
   <span>Cadenas</span><div class="divisor-linea"></div>
   <span>Gargantillas</span><div class="divisor-linea"></div>
-  <span>Combos</span>
 </div>
 
 <!-- ══════════════════════════════════════════════
@@ -221,31 +222,6 @@
 </section>
 
 <!-- ══════════════════════════════════════════════
-     TESTIMONIOS
-══════════════════════════════════════════════ -->
-<section class="seccion-alt" aria-label="Opiniones de clientas">
-  <p class="etiqueta-seccion">✦ Nos eligen</p>
-  <h2 class="titulo-seccion">Opiniones</h2>
-  <div class="testimonios-grilla">
-    <div class="testimonio-card">
-      <div class="testimonio-estrellas">★★★★★</div>
-      <p class="testimonio-texto">"Espacio preparado para sumar reseñas reales de clientas próximamente."</p>
-      <div class="testimonio-autor">— Próximamente</div>
-    </div>
-    <div class="testimonio-card">
-      <div class="testimonio-estrellas">★★★★★</div>
-      <p class="testimonio-texto">"Espacio preparado para sumar reseñas reales de clientas próximamente."</p>
-      <div class="testimonio-autor">— Próximamente</div>
-    </div>
-    <div class="testimonio-card">
-      <div class="testimonio-estrellas">★★★★★</div>
-      <p class="testimonio-texto">"Espacio preparado para sumar reseñas reales de clientas próximamente."</p>
-      <div class="testimonio-autor">— Próximamente</div>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════════════════════════════════════
      CONTACTO
 ══════════════════════════════════════════════ -->
 <section class="seccion-contacto" id="contacto" aria-label="Contacto y pedidos">
@@ -265,11 +241,11 @@
         <div class="link-valor">+54 9 3815 406107</div>
       </div>
     </a>
-    <a class="link-contacto" href="https://instagram.com/lm.accesorios" target="_blank" rel="noopener">
+    <a class="link-contacto" href="https://www.instagram.com/l.m.accesorios6?igsh=M3RhaWN1d293NXNr" target="_blank" rel="noopener">
       <span class="link-icono"><i class="fa-brands fa-instagram"></i></span>
       <div>
         <div class="link-label">Instagram</div>
-        <div class="link-valor">@lm.accesorios</div>
+        <div class="link-valor">@L.M.Accesorios</div>
       </div>
     </a>
     <div class="link-contacto" style="cursor:default">
@@ -300,7 +276,7 @@
     <div class="footer-col">
       <h4>Contacto</h4>
       <a href="https://wa.me/5493815406107" target="_blank" rel="noopener">+54 9 3815 406107</a>
-      <a href="https://instagram.com/lm.accesorios" target="_blank" rel="noopener">@lm.accesorios</a>
+      <a href="https://www.instagram.com/l.m.accesorios6?igsh=M3RhaWN1d293NXNr" target="_blank" rel="noopener">@L.M.Accesorios</a>
       <p>Tucumán, Argentina</p>
     </div>
     <div class="footer-col">
@@ -351,8 +327,6 @@
     <button class="btn-cerrar-modal" onclick="cerrarModalProducto()" aria-label="Cerrar">✕</button>
     <h3 id="modalNombre"></h3>
     <p id="modalDescripcion"></p>
-    <div class="modal-detalle">Material</div>
-    <div id="modalMaterial"></div>
     <div id="modalPrecio"></div>
     <div id="modalStock" class="producto-stock"></div>
     <div class="modal-selector-cantidad">
