@@ -38,22 +38,24 @@ section { padding: var(--espacio-seccion-desktop); }
   letter-spacing: 0.02em;
 }
 
-/* — Badges de producto (Nuevo / Oferta / Más vendido) — */
+/* — Badges de producto (Nuevo / Oferta / Más vendidos) — */
 .badge {
   position: absolute; top: 0.7rem; left: 0.7rem; z-index: 2;
   font-size: 0.58rem; letter-spacing: 0.14em; text-transform: uppercase;
   padding: 0.28rem 0.6rem; color: white;
   background: var(--carbon);
 }
-.badge-nuevo   { background: var(--carbon); }
-.badge-oferta  { background: var(--stock-ultimas); }
-.badge-vendido { background: var(--carbon-dark); }
+.badge-nuevo         { background: var(--carbon); }
+.badge-oferta        { background: var(--stock-ultimas); }
+.badge-vendido,
+.badge-mas-vendido  { background: var(--carbon-dark); }
 
 /* — Estados de stock (texto + punto de color) — */
 .producto-stock { font-size: 0.62rem; margin-top: 0.35rem; letter-spacing: 0.02em; }
 .stock-disponible { color: var(--stock-disponible); }
-.stock-ultimas     { color: var(--stock-ultimas); }
-.stock-agotado     { color: var(--stock-agotado); }
+.stock-pocas      { color: var(--stock-ultimas); }
+.stock-ultimas    { color: var(--stock-ultimas); }
+.stock-agotado    { color: var(--stock-agotado); }
 
 /* — Animación de aparición al hacer scroll (fade + slide up sutil) — */
 .reveal {

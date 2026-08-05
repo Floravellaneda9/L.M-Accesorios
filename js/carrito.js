@@ -29,11 +29,6 @@ export function agregarAlCarrito(id, cantidad = 1) {
   if (!prod) return { ok: false, mensaje: 'Producto no encontrado' };
 
   const enCarrito = carrito.find(c => c.id === id);
-  const qtyActual = enCarrito ? enCarrito.qty : 0;
-
-  if (qtyActual + cantidad > prod.stock) {
-    return { ok: false, mensaje: 'No hay más stock disponible' };
-  }
 
   if (enCarrito) {
     enCarrito.qty += cantidad;
@@ -60,13 +55,8 @@ export function cambiarCantidad(id, delta) {
     quitarDelCarrito(id);
     return { ok: true, mensaje: '' };
   }
-  if (item.qty > prod.stock) {
-    item.qty = prod.stock;
-    return { ok: false, mensaje: 'Stock máximo alcanzado' };
-  }
   return { ok: true, mensaje: '' };
-}
-
+ }
 // Arma el link de WhatsApp con el detalle del pedido
 export function construirLinkWhatsapp() {
   const lineas = carrito.map(c =>

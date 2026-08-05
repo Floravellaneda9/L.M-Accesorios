@@ -220,7 +220,7 @@ export function cambiarCantidadModal(delta) {
   const modal = document.getElementById('modalProducto');
   const p = obtenerProductoPorId(modal.dataset.id);
   if (!p) return;
-  cantidadModal = Math.min(Math.max(cantidadModal + delta, 1), p.stock);
+  cantidadModal = Math.max(cantidadModal + delta, 1);
   document.getElementById('modalCantidad').textContent = cantidadModal;
 }
  
